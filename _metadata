@@ -3,7 +3,7 @@
   "friendlyName": "Fleurs Boss Health Bar Framework",
   "author": "fleurs",
   "version": "0.31.0",
-  "description": "A common frame for the great foes of Asterbound. Give each boss a bar of its own with layered shields, fading damage trails and artwork that changes with the fight. A built-in bar serves all unregistered Special bosses.",
+  "description": "Requires Asterbound. Give each boss a bar of its own with layered shields, fading damage trails and artwork that changes with the fight. A common bar serves all unregistered Special bosses. All artwork by yLinKis.\nProject: https://github.com/ErodeesFleurs/Asterbound\nLatest release: https://github.com/ErodeesFleurs/Asterbound/releases/latest",
   "requires": [
     "base",
     "asterbound_base"

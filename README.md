@@ -10,7 +10,13 @@ Give a dragon a crown of bone, a knight a shield, and a machine a bank of warnin
 
 **For mod authors:** A registry entry and a set of images suffice for a custom bar. Add a client-side Lua script only if the design calls for live shields, changing forms or animation beyond health thresholds.
 
+## Acknowledgements
+
+All artwork in this framework was drawn by **yLinKis**. Our heartfelt thanks for every detail of the common bar, from the frame to the last sliver of health.
+
 ## Installation
+
+**Requires [Asterbound](https://github.com/ErodeesFleurs/Asterbound).** The original Starbound client alone cannot run this framework. [Download the latest Asterbound release](https://github.com/ErodeesFleurs/Asterbound/releases/latest) and choose the package for your platform.
 
 Place the mod folder or its `.pak` in the Asterbound `mods` directory, then restart the game completely. On Linux, the unpacked folder normally lives here:
 
