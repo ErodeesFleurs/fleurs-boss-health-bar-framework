@@ -187,3 +187,9 @@ In a disposable test world, use the following command to give an unregistered Pe
 Expect the common bar. For a `native` registration, test the actual encounter **without** the adapter. Check the opening dialogue, first attack, retreat and return. Inspect the artwork at full health and again at 1%: an ornate frame can hide the last sliver.
 
 Restart after changing the registry. For distribution, pack the mod with `asset_packer` and include `_metadata` at the archive root.
+
+## Licence
+
+The source code and configuration files of **Fleurs Boss Health Bar Framework** are free software. You may redistribute and modify them under the terms of the [GNU General Public License](LICENSE) as published by the Free Software Foundation, either version 3 of the License or, at your option, any later version (`GPL-3.0-or-later`).
+
+This licence covers only the code and configuration. It grants no rights to the artwork by **yLinKis** or to screenshots. To reuse or redistribute those images, obtain separate permission from the respective rights holders.
