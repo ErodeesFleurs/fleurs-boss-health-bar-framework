@@ -1,0 +1,14 @@
+{
+  "panes": {
+    "SpecialHealth": {
+      "open": false
+    },
+    "BossBarFramework": {
+      "config": "/interface/bossbar/bossbar.config",
+      "layer": "Background",
+      "scope": "session",
+      "open": true,
+      "order": 125
+    }
+  }
+}

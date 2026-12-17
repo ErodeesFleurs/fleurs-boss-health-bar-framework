@@ -1,0 +1,12 @@
+[
+  [
+    {"op": "test", "path": "/baseParameters", "inverse": true},
+    {"op": "add", "path": "/baseParameters", "value": {}}
+  ],
+  [
+    {"op": "test", "path": "/baseParameters/scripts", "inverse": true},
+    {"op": "add", "path": "/baseParameters/scripts", "value": []}
+  ],
+  {"op": "test", "path": "/baseParameters/scripts", "search": "/scripts/bossbar/adapter.lua", "inverse": true},
+  {"op": "add", "path": "/baseParameters/scripts/-", "value": "/scripts/bossbar/adapter.lua"}
+]
