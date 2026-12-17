@@ -1,10 +1,12 @@
 # Fleurs Boss Health Bar Framework
 
+[Subscribe to Fleurs Boss Health Bar Framework on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3857535571)
+
 *Suus cuique honos.* — To each their due honour.
 
 Give a dragon a crown of bone, a knight a shield, and a machine a bank of warning lamps. The framework draws the health bar; the encounter decides when the battle begins.
 
-**For players:** The framework works on its own. It supplies a common bar for every unregistered `Special` boss. For ten designs drawn expressly for the original encounters, install **Fleurs Vanilla Boss Health Bar** alongside it.
+**For players:** The framework works on its own. It supplies a common bar for every unregistered `Special` boss. For ten designs drawn expressly for the original encounters, install [Fleurs Vanilla Boss Health Bar](https://steamcommunity.com/sharedfiles/filedetails/?id=3857535700) alongside it.
 
 **For mod authors:** A registry entry and a set of images suffice for a custom bar. Add a client-side Lua script only if the design calls for live shields, changing forms or animation beyond health thresholds.
 
